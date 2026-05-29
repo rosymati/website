@@ -33,7 +33,7 @@ export const contacts = {
 	},
 	twitter: {
 		name: 'Twitter',
-		handle: '@rosymati',
+		handle: '@_rosymati',
 		href: 'https://x.com/_rosymati',
 		color: 'peach' as AccentColor,
 	},
